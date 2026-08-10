@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0d0d0d;
+    color: #999;
+    font-family: monospace;
+    min-height: 100vh;
+}
+
+.container {
+    padding: 3rem;
+}
+
+header {
+    margin-bottom: 4rem;
+}
+
+.logo {
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    color: #666;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+}
+
+nav a {
+    font-size: 14px;
+    color: #666;
+    text-decoration: none;
+    letter-spacing: 0.05em;
+    transition: color 0.15s;
+}
+
+nav a:hover, nav a.active {
+    color: #00FF99;
+}
+
+#view-content {
+    margin-top: 2rem;
+    height: calc(100vh - 15rem);
+}
+
+/* Scratch Module Styles */
+.scratch-wrap {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.scratch-wrap textarea {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: #aaa;
+    font-family: monospace;
+    font-size: 16px;
+    line-height: 1.6;
+    resize: none;
+    outline: none;
+    width: 100%;
+}
+
+.scratch-footer {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 1rem;
+    font-size: 12px;
+    color: #555;
+    border-top: 1px solid #222;
+}
+
+.scratch-footer .status.saved {
+    color: #00FF99;
+    transition: color 0.5s;
+}
